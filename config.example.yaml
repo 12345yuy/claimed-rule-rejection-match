@@ -1,0 +1,6 @@
+# Example values only. Never commit real identifiers or credentials.
+# config.yaml and evidence.json are gitignored.
+expected_fields:
+  # Placeholder list of fields that must match each claim.
+  - example_field
+require_self_stamped: true # Placeholder toggle; require generator-stamped timestamps.
